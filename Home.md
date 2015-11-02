@@ -6,4 +6,4 @@ identify your project.
 
 | Project Name | Short Description | Link to Github Repository |
 |:-------------|:------------------|:--------------------------|
-|              |                   |                           |
+|Rezeptdatenbank         |       The user can search a list of recipes for the ingredients found in his/her fridge and have the application retrieve a list with recipes that include those ingredients.             |     https://github.com/ChristinaGu/ws15-wt1-rezepte.git                      |
