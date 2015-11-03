@@ -11,5 +11,5 @@ identify your project.
 |receptoo | see project readme | https://github.com/jshwdmnn/receptoo
 |gamble | "Tippspiel" | https://github.com/OllieClash/gamble
 |Vereins-Management | App to organize weekly meetings for a group. Similar to doodle, but specifically for recurring events and hopefully with a nice overview. | https://github.com/Kokka/ws15-wt1-clubs
-|WG_Verwaltung | WG-Verwaltung made easy. Keinen Stress mehr zwischen Mitbewohnern. Alle Einkaufslisten werden zentral verwaltet und alle Ausgaben protokolliert. | https://github.com/LuiSlacker/wg-management.git
+|WG-Verwaltung | WG-Verwaltung made easy. Keinen Stress mehr zwischen Mitbewohnern. Alle Einkaufslisten werden zentral verwaltet und alle Ausgaben protokolliert. | https://github.com/LuiSlacker/wg-management.git
 
