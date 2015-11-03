@@ -10,3 +10,5 @@ identify your project.
 |rez-app-te | | https://github.com/maxbehr/rez-app-te
 |receptoo | see project readme | https://github.com/jshwdmnn/receptoo
 |gamble | "Tippspiel" | https://github.com/OllieClash/gamble
+|Vereins-Management | App to organize weekly meetings for a group. Similar to doodle, but specifically for recurring events and hopefully with a nice overview. | https://github.com/Kokka/ws15-wt1-clubs
+
