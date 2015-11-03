@@ -8,3 +8,4 @@ identify your project.
 |:-------------|:------------------|:--------------------------|
 |Rezeptdatenbank         |       The user can search a list of recipes for the ingredients found in his/her fridge and have the application retrieve a list with recipes that include those ingredients.             |     https://github.com/ChristinaGu/ws15-wt1-rezepte.git                      |
 |rez-app-te | | https://github.com/maxbehr/rez-app-te
+|receptoo | | https://github.com/jshwdmnn/receptoo
