@@ -13,4 +13,5 @@ identify your project.
 |gamble | "Tippspiel" | https://github.com/OllieClash/gamble
 |Vereins-Management | App to organize weekly meetings for a group. Similar to doodle, but specifically for recurring events and hopefully with a nice overview. | https://github.com/Kokka/ws15-wt1-clubs
 |WG-Verwaltung | WG-Verwaltung made easy. Keinen Stress mehr zwischen Mitbewohnern. Alle Einkaufslisten werden zentral verwaltet und alle Ausgaben protokolliert. | https://github.com/LuiSlacker/wg-management.git
+|Trainingstagebuch|Trainingstagebuch zum Festhalten von Trainingsergebnissen für Trainingseinheiten|https://github.com/blackbirdone/training-schedule.git|
 
