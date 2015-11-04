@@ -7,7 +7,7 @@ identify your project.
 | Project Name | Short Description | Link to Github Repository |
 |:-------------|:------------------|:--------------------------|
 |FileHoster |The user can upload different types of files which are being handled. Image files will be presented with a preview. Other files will be handled in a different way. Users can register and login to have a relation to uploaded files. They are able to manage and to have an overview of their data and send secret links to other people.| https://github.com/cerebellum42/wt1wa-rails-hoster |
-|Rezeptdatenbank         |       The user can search a list of recipes for the ingredients found in his/her fridge and have the application retrieve a list with recipes that include those ingredients.             |     https://github.com/ChristinaGu/ws15-wt1-rezepte.git                      |
+|ReciPea         |       The user can search a list of recipes for the ingredients found in his/her fridge and have the application retrieve a list with recipes that include those ingredients.             |     https://github.com/ChristinaGu/ws15-wt1-rezepte.git                      |
 |rez-app-te | | https://github.com/maxbehr/rez-app-te
 |receptoo | see project readme | https://github.com/jshwdmnn/receptoo
 |gamble | "Tippspiel" | https://github.com/OllieClash/gamble
