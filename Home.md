@@ -15,4 +15,4 @@ identify your project.
 |WG-Verwaltung | WG-Verwaltung made easy. Keinen Stress mehr zwischen Mitbewohnern. Alle Einkaufslisten werden zentral verwaltet und alle Ausgaben protokolliert. | https://github.com/LuiSlacker/wg-management.git
 |Trainingstagebuch|Trainingstagebuch zum Festhalten von Trainingsergebnissen für Trainingseinheiten|https://github.com/blackbirdone/training-schedule.git|
 |ImageHost|Application following the idea of Imgur. |https://github.com/albrechtsimon/image_host|
-| POI | Points of interest, z.B. ein Museum oder Shop, können von Usern angelegt, in Kategorien eingeteilt und kommentiert werden. | https://github.com/SilGru/htw-imi-wt1wa-ws2015-poi
+| POI | Points of interest, z.B. ein Museum oder Shop, können von Usern angelegt, in Kategorien eingeteilt und kommentiert werden. | https://github.com/SilGru/htw-imi-wt1wa-ws2015-poi.git
